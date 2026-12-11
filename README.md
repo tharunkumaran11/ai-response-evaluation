@@ -2,8 +2,6 @@
 
 I built this local Streamlit workspace to compare two AI responses, collect human ratings, and review those ratings before they enter a paired benchmark. It uses Python 3.12 and SQLite and requires no model API or API key.
 
-
-
 ## Run locally
 
 From the extracted repository folder, run:
